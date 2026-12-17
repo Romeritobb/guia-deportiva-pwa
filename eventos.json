@@ -1,0 +1,780 @@
+{
+  "actualizado": "2026-12-17T20:55:00+01:00",
+  "eventos": [
+    {
+      "id": "2026-12-17-el-fener-maccabi",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 18",
+      "titulo": "Fenerbahçe Istanbul vs Maccabi Tel Aviv",
+      "participantes": ["Fenerbahçe Istanbul", "Maccabi Tel Aviv"],
+      "fechaHora": "2026-12-17T18:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "M+ Deportes / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-17-el-rma-val",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 18",
+      "titulo": "Real Madrid vs Valencia Basket",
+      "participantes": ["Real Madrid", "Valencia Basket"],
+      "fechaHora": "2026-12-17T20:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-17-cdr-avila-rma",
+      "deporte": "futbol",
+      "competicion": "futbol-copa-del-rey",
+      "jornada": "Dieciseisavos de final",
+      "titulo": "Real Ávila vs Real Madrid",
+      "participantes": ["Real Ávila", "Real Madrid"],
+      "fechaHora": "2026-12-17T21:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+" }
+      ]
+    },
+    {
+      "id": "2026-12-17-uecl-ata-mja",
+      "deporte": "futbol",
+      "competicion": "conference-league",
+      "jornada": "Jornada 6",
+      "titulo": "Atalanta BC vs Mjällby AIF",
+      "participantes": ["Atalanta BC", "Mjällby AIF"],
+      "fechaHora": "2026-12-17T22:00:00+02:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-17-uecl-bra-egn",
+      "deporte": "futbol",
+      "competicion": "conference-league",
+      "jornada": "Jornada 6",
+      "titulo": "SC Braga vs KF Egnatia",
+      "participantes": ["SC Braga", "KF Egnatia"],
+      "fechaHora": "2026-12-17T22:00:00+02:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-17-uecl-twe-kai",
+      "deporte": "futbol",
+      "competicion": "conference-league",
+      "jornada": "Jornada 6",
+      "titulo": "FC Twente vs FC Kairat Almaty",
+      "participantes": ["FC Twente", "FC Kairat Almaty"],
+      "fechaHora": "2026-12-17T22:00:00+02:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+      ]
+    },
+    {
+      "id": "2026-12-17-uecl-gen-bra",
+      "deporte": "futbol",
+      "competicion": "conference-league",
+      "jornada": "Jornada 6",
+      "titulo": "KAA Gent vs SK Brann",
+      "participantes": ["KAA Gent", "SK Brann"],
+      "fechaHora": "2026-12-17T22:00:00+02:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
+      ]
+    },
+    {
+      "id": "2026-12-18-sa-fro-laz",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "Frosinone vs Lazio",
+      "participantes": ["Frosinone", "Lazio"],
+      "fechaHora": "2026-12-18T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-18-bl-fcb-svw",
+      "deporte": "futbol",
+      "competicion": "bundesliga",
+      "jornada": "Jornada 14",
+      "titulo": "Bayern Múnich vs Werder Bremen",
+      "participantes": ["Bayern Múnich", "Werder Bremen"],
+      "fechaHora": "2026-12-18T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-18-el-bkn-par",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 18",
+      "titulo": "Baskonia vs Paris Basketball",
+      "participantes": ["Baskonia", "Paris Basketball"],
+      "fechaHora": "2026-12-18T20:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "#Vamos / M+ Deportes" }
+      ]
+    },
+    {
+      "id": "2026-12-18-sa-lec-int",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "Lecce vs Inter de Milán",
+      "participantes": ["Lecce", "Inter de Milán"],
+      "fechaHora": "2026-12-18T20:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-18-el-bar-vir",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 18",
+      "titulo": "FC Barcelona vs Virtus Bologna",
+      "participantes": ["FC Barcelona", "Virtus Bologna"],
+      "fechaHora": "2026-12-18T20:45:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-19-pl-bre-new",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Brentford vs Newcastle United",
+      "participantes": ["Brentford", "Newcastle United"],
+      "fechaHora": "2026-12-19T12:30:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll-sev-rac",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Sevilla FC vs Racing de Santander",
+      "participantes": ["Sevilla FC", "Racing de Santander"],
+      "fechaHora": "2026-12-19T14:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll2-sab-lpa",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "CE Sabadell vs UD Las Palmas",
+      "participantes": ["CE Sabadell", "UD Las Palmas"],
+      "fechaHora": "2026-12-19T14:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-19-sa-sas-par",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "Sassuolo vs Parma",
+      "participantes": ["Sassuolo", "Parma"],
+      "fechaHora": "2026-12-19T15:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+      ]
+    },
+    {
+      "id": "2026-12-19-bl-b04-sge",
+      "deporte": "futbol",
+      "competicion": "bundesliga",
+      "jornada": "Jornada 14",
+      "titulo": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "participantes": ["Bayer Leverkusen", "Eintracht Frankfurt"],
+      "fechaHora": "2026-12-19T15:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-19-pl-mci-hul",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Manchester City vs Hull City",
+      "participantes": ["Manchester City", "Hull City"],
+      "fechaHora": "2026-12-19T15:00:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-pl-lee-ful",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Leeds United vs Fulham",
+      "participantes": ["Leeds United", "Fulham"],
+      "fechaHora": "2026-12-19T15:00:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll-val-esp",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Valencia CF vs RCD Espanyol",
+      "participantes": ["Valencia CF", "RCD Espanyol"],
+      "fechaHora": "2026-12-19T16:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll2-ceu-eib",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "AD Ceuta FC vs SD Eibar",
+      "participantes": ["AD Ceuta FC", "SD Eibar"],
+      "fechaHora": "2026-12-19T16:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-19-sa-mil-com",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "AC Milan vs Como 1907",
+      "participantes": ["AC Milan", "Como 1907"],
+      "fechaHora": "2026-12-19T18:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-19-acb-mur-bur",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "UCAM Murcia vs San Pablo Burgos",
+      "participantes": ["UCAM Murcia", "San Pablo Burgos"],
+      "fechaHora": "2026-12-19T18:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll-osa-vil",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "CA Osasuna vs Villarreal CF",
+      "participantes": ["CA Osasuna", "Villarreal CF"],
+      "fechaHora": "2026-12-19T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-pl-liv-tot",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Liverpool vs Tottenham Hotspur",
+      "participantes": ["Liverpool", "Tottenham Hotspur"],
+      "fechaHora": "2026-12-19T17:30:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-bl-rbl-bvb",
+      "deporte": "futbol",
+      "competicion": "bundesliga",
+      "jornada": "Jornada 14",
+      "titulo": "RB Leipzig vs Borussia Dortmund",
+      "participantes": ["RB Leipzig", "Borussia Dortmund"],
+      "fechaHora": "2026-12-19T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 2" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll2-bur-gir",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "Burgos CF vs Girona FC",
+      "participantes": ["Burgos CF", "Girona FC"],
+      "fechaHora": "2026-12-19T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-19-acb-uni-jov",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Unicaja vs Joventut Badalona",
+      "participantes": ["Unicaja", "Joventut Badalona"],
+      "fechaHora": "2026-12-19T19:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-19-sa-rom-juv",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "AS Roma vs Juventus",
+      "participantes": ["AS Roma", "Juventus"],
+      "fechaHora": "2026-12-19T20:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-19-ll-bar-rso",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "FC Barcelona vs Real Sociedad",
+      "participantes": ["FC Barcelona", "Real Sociedad"],
+      "fechaHora": "2026-12-19T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-19-acb-lle-bre",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Hiopos Lleida vs Río Breogán",
+      "participantes": ["Hiopos Lleida", "Río Breogán"],
+      "fechaHora": "2026-12-19T21:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-nba-lal-den",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Los Angeles Lakers vs Denver Nuggets",
+      "participantes": ["Los Angeles Lakers", "Denver Nuggets", "LeBron James", "Nikola Jokić"],
+      "fechaHora": "2026-12-20T03:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-acb-man-gir",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "BAXI Manresa vs Bàsquet Girona",
+      "participantes": ["BAXI Manresa", "Bàsquet Girona"],
+      "fechaHora": "2026-12-20T12:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-acb-val-ten",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Valencia Basket vs La Laguna Tenerife",
+      "participantes": ["Valencia Basket", "La Laguna Tenerife"],
+      "fechaHora": "2026-12-20T12:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-sa-fio-bol",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "Fiorentina vs Bologna",
+      "participantes": ["Fiorentina", "Bologna"],
+      "fechaHora": "2026-12-20T12:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll-ray-mal",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Rayo Vallecano vs Málaga CF",
+      "participantes": ["Rayo Vallecano", "Málaga CF"],
+      "fechaHora": "2026-12-20T14:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-20-pl-bha-ips",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Brighton & Hove Albion vs Ipswich Town",
+      "participantes": ["Brighton & Hove Albion", "Ipswich Town"],
+      "fechaHora": "2026-12-20T14:00:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-pl-nfo-eve",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Nottingham Forest vs Everton",
+      "participantes": ["Nottingham Forest", "Everton"],
+      "fechaHora": "2026-12-20T14:00:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll2-ten-ovi",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "CD Tenerife vs Real Oviedo",
+      "participantes": ["CD Tenerife", "Real Oviedo"],
+      "fechaHora": "2026-12-20T15:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-20-bl-scf-vfb",
+      "deporte": "futbol",
+      "competicion": "bundesliga",
+      "jornada": "Jornada 14",
+      "titulo": "SC Freiburg vs VfB Stuttgart",
+      "participantes": ["SC Freiburg", "VfB Stuttgart"],
+      "fechaHora": "2026-12-20T15:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll-cel-atm",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "RC Celta vs Atlético de Madrid",
+      "participantes": ["RC Celta", "Atlético de Madrid"],
+      "fechaHora": "2026-12-20T16:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ (Dial 7)" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-20-acb-bil-bar",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Surne Bilbao Basket vs Barça",
+      "participantes": ["Surne Bilbao Basket", "Barça"],
+      "fechaHora": "2026-12-20T17:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "movistar", "canal": "#Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-20-pl-ars-mun",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Arsenal vs Manchester United",
+      "participantes": ["Arsenal", "Manchester United"],
+      "fechaHora": "2026-12-20T16:30:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-20-acb-bkn-and",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Baskonia vs MoraBanc Andorra",
+      "participantes": ["Baskonia", "MoraBanc Andorra"],
+      "fechaHora": "2026-12-20T18:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll-ala-elc",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Deportivo Alavés vs Elche CF",
+      "participantes": ["Deportivo Alavés", "Elche CF"],
+      "fechaHora": "2026-12-20T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll-get-lev",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Getafe CF vs Levante UD",
+      "participantes": ["Getafe CF", "Levante UD"],
+      "fechaHora": "2026-12-20T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll2-spo-leg",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "Real Sporting vs CD Leganés",
+      "participantes": ["Real Sporting", "CD Leganés"],
+      "fechaHora": "2026-12-20T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-20-acb-zar-rma",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 13",
+      "titulo": "Casademont Zaragoza vs Real Madrid",
+      "participantes": ["Casademont Zaragoza", "Real Madrid"],
+      "fechaHora": "2026-12-20T19:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "movistar", "canal": "Movistar Plus+" }
+      ]
+    },
+    {
+      "id": "2026-12-20-sa-ata-nap",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 16",
+      "titulo": "Atalanta vs Napoli",
+      "participantes": ["Atalanta", "Napoli"],
+      "fechaHora": "2026-12-20T20:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+      ]
+    },
+    {
+      "id": "2026-12-20-ll-dep-rma",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "RC Deportivo de La Coruña vs Real Madrid",
+      "participantes": ["RC Deportivo de La Coruña", "Real Madrid"],
+      "fechaHora": "2026-12-20T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-20-nba-hou-tor",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Houston Rockets vs Toronto Raptors",
+      "participantes": ["Houston Rockets", "Toronto Raptors"],
+      "fechaHora": "2026-12-20T21:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-21-nba-okc-atl",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Oklahoma City Thunder vs Atlanta Hawks",
+      "participantes": ["Oklahoma City Thunder", "Atlanta Hawks"],
+      "fechaHora": "2026-12-21T01:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-21-ll2-celb-eld",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 19",
+      "titulo": "RC Celta Fortuna vs CD Eldense",
+      "participantes": ["RC Celta Fortuna", "CD Eldense"],
+      "fechaHora": "2026-12-21T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
+        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+      ]
+    },
+    {
+      "id": "2026-12-21-ll-ath-bet",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 17",
+      "titulo": "Athletic Club vs Real Betis",
+      "participantes": ["Athletic Club", "Real Betis"],
+      "fechaHora": "2026-12-21T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
+        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+      ]
+    },
+    {
+      "id": "2026-12-21-pl-che-avl",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 16",
+      "titulo": "Chelsea vs Aston Villa",
+      "participantes": ["Chelsea", "Aston Villa"],
+      "fechaHora": "2026-12-21T20:00:00Z",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-nyk-sas",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "New York Knicks vs San Antonio Spurs",
+      "participantes": ["New York Knicks", "San Antonio Spurs", "Victor Wembanyama"],
+      "fechaHora": "2026-12-25T18:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-bos-mia",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Boston Celtics vs Miami Heat",
+      "participantes": ["Boston Celtics", "Miami Heat"],
+      "fechaHora": "2026-12-25T20:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-lal-phi",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Los Angeles Lakers vs Philadelphia 76ers",
+      "participantes": ["Los Angeles Lakers", "Philadelphia 76ers", "LeBron James", "Joel Embiid"],
+      "fechaHora": "2026-12-25T23:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    }
+  ]
+}

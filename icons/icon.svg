@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Guía Deportiva PWA">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="url(#accent)" stroke-width="10" opacity="0.45"/>
+  <!-- Stylized TV / Stadium broadcast frame -->
+  <rect x="88" y="128" width="336" height="224" rx="32" fill="#131c2e" stroke="#38bdf8" stroke-width="14"/>
+  <!-- Play / Live broadcast triangle -->
+  <polygon points="222,192 222,288 308,240" fill="#f8fafc"/>
+  <!-- Live indicator dot -->
+  <circle cx="378" cy="172" r="16" fill="#ef4444"/>
+  <circle cx="378" cy="172" r="24" fill="none" stroke="#ef4444" stroke-width="4" opacity="0.5"/>
+  <!-- Platform color bar -->
+  <rect x="136" y="380" width="72" height="14" rx="7" fill="#facc15"/>
+  <rect x="220" y="380" width="72" height="14" rx="7" fill="#38bdf8"/>
+  <rect x="304" y="380" width="72" height="14" rx="7" fill="#22c55e"/>
+</svg>
