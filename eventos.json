@@ -1,372 +1,6 @@
 {
-  "actualizado": "2026-12-17T22:05:00+01:00",
+  "actualizado": "2026-12-19T10:42:00+01:00",
   "eventos": [
-    {
-      "id": "2026-12-17-nba-dal-phi",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Dallas Mavericks vs Philadelphia 76ers",
-      "participantes": ["Dallas Mavericks", "Philadelphia 76ers"],
-      "fechaHora": "2026-12-17T01:00:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-17-el-fener-maccabi",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 18",
-      "titulo": "Fenerbahçe Istanbul vs Maccabi Tel Aviv",
-      "participantes": ["Fenerbahçe Istanbul", "Maccabi Tel Aviv"],
-      "fechaHora": "2026-12-17T18:45:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "M+ Deportes / #Vamos" }
-      ]
-    },
-    {
-      "id": "2026-12-17-el-rma-val",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 18",
-      "titulo": "Real Madrid vs Valencia Basket",
-      "participantes": ["Real Madrid", "Valencia Basket"],
-      "fechaHora": "2026-12-17T20:45:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
-      ]
-    },
-    {
-      "id": "2026-12-17-cdr-avila-rma",
-      "deporte": "futbol",
-      "competicion": "futbol-copa-del-rey",
-      "jornada": "Dieciseisavos de final",
-      "titulo": "Real Ávila vs Real Madrid",
-      "participantes": ["Real Ávila", "Real Madrid"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+" }
-      ]
-    },
-    {
-      "id": "2026-12-17-efl-fle-eve",
-      "deporte": "futbol",
-      "competicion": "carabao-cup",
-      "jornada": "Cuartos de final",
-      "titulo": "Fleetwood Town vs Everton",
-      "participantes": ["Fleetwood Town", "Everton"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-ajx-get",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "AFC Ajax vs Getafe CF",
-      "participantes": ["AFC Ajax", "Getafe CF"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-mon-lin",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "AS Mónaco vs Lincoln Red Imps",
-      "participantes": ["AS Mónaco", "Lincoln Red Imps"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-ata-mja",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Atalanta BC vs Mjällby AIF",
-      "participantes": ["Atalanta BC", "Mjällby AIF"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-lug-stv",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FC Lugano vs Sint-Truiden",
-      "participantes": ["FC Lugano", "Sint-Truiden"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-mid-haj",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FC Midtjylland vs Hajduk Split",
-      "participantes": ["FC Midtjylland", "Hajduk Split"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 5" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-nor-kup",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FC Nordsjælland vs KuPS Kuopio",
-      "participantes": ["FC Nordsjælland", "KuPS Kuopio"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 6" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-twe-kai",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FC Twente vs FC Kairat Almaty",
-      "participantes": ["FC Twente", "FC Kairat Almaty"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 7" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-bor-rig",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FK Borac Banja Luka vs Riga FC",
-      "participantes": ["FK Borac Banja Luka", "Riga FC"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 8" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-czv-tra",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Estrella Roja vs Trabzonspor",
-      "participantes": ["Estrella Roja", "Trabzonspor"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 9" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-jab-ibe",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FK Jablonec vs FC Iberia 1999 Tiflis",
-      "participantes": ["FK Jablonec", "FC Iberia 1999 Tiflis"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 10" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-kau-scf",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "FK Kauno Žalgiris vs SC Friburgo",
-      "participantes": ["FK Kauno Žalgiris", "SC Friburgo"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 11" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-int-agf",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Inter Club d'Escaldes vs AGF Aarhus",
-      "participantes": ["Inter Club d'Escaldes", "AGF Aarhus"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 12" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-gen-bra",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "KAA Gent vs SK Brann",
-      "participantes": ["KAA Gent", "SK Brann"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 13" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-paf-hea",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Pafos FC vs Hearts",
-      "participantes": ["Pafos FC", "Hearts"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 14" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-pan-bha",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Panathinaikos vs Brighton & Hove Albion",
-      "participantes": ["Panathinaikos", "Brighton & Hove Albion"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 15" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-csk-thu",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "CSKA Sofía vs FC Thun",
-      "participantes": ["CSKA Sofía", "FC Thun"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 16" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-bra-egn",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "SC Braga vs KF Egnatia",
-      "participantes": ["SC Braga", "KF Egnatia"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 17" }
-      ]
-    },
-    {
-      "id": "2026-12-17-uecl-cra-cop",
-      "deporte": "futbol",
-      "competicion": "conference-league",
-      "jornada": "Jornada 6",
-      "titulo": "Universitatea Craiova vs FC Copenhague",
-      "participantes": ["Universitatea Craiova", "FC Copenhague"],
-      "fechaHora": "2026-12-17T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 18" }
-      ]
-    },
-    {
-      "id": "2026-12-18-sa-fro-laz",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Frosinone vs Lazio",
-      "participantes": ["Frosinone", "Lazio"],
-      "fechaHora": "2026-12-18T18:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
-      ]
-    },
-    {
-      "id": "2026-12-18-bl-fcb-svw",
-      "deporte": "futbol",
-      "competicion": "bundesliga",
-      "jornada": "Jornada 14",
-      "titulo": "Bayern Múnich vs Werder Bremen",
-      "participantes": ["Bayern Múnich", "Werder Bremen"],
-      "fechaHora": "2026-12-18T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-18-el-bkn-par",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 18",
-      "titulo": "Baskonia vs Paris Basketball",
-      "participantes": ["Baskonia", "Paris Basketball"],
-      "fechaHora": "2026-12-18T20:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "#Vamos / M+ Deportes" }
-      ]
-    },
-    {
-      "id": "2026-12-18-sa-lec-int",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Lecce vs Inter de Milán",
-      "participantes": ["Lecce", "Inter de Milán"],
-      "fechaHora": "2026-12-18T20:45:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-18-el-bar-vir",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 18",
-      "titulo": "FC Barcelona vs Virtus Bolonia",
-      "participantes": ["FC Barcelona", "Virtus Bolonia"],
-      "fechaHora": "2026-12-18T20:45:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
-      ]
-    },
     {
       "id": "2026-12-19-nba-lal-den",
       "deporte": "baloncesto",
@@ -1172,6 +806,71 @@
       "duracionMin": 120,
       "emisiones": [
         { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-22-nba-dal-gsw",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Dallas Mavericks vs Golden State Warriors",
+      "participantes": ["Dallas Mavericks", "Golden State Warriors", "Stephen Curry"],
+      "fechaHora": "2026-12-22T04:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-22-el-asv-bar",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 19",
+      "titulo": "LDLC ASVEL Villeurbanne vs Barça",
+      "participantes": ["LDLC ASVEL Villeurbanne", "Barça", "FC Barcelona"],
+      "fechaHora": "2026-12-22T20:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-22-el-vir-rma",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 19",
+      "titulo": "Virtus Bolonia vs Real Madrid",
+      "participantes": ["Virtus Bolonia", "Real Madrid"],
+      "fechaHora": "2026-12-22T20:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-23-el-zal-val",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 19",
+      "titulo": "Žalgiris Kaunas vs Valencia Basket",
+      "participantes": ["Žalgiris Kaunas", "Valencia Basket"],
+      "fechaHora": "2026-12-23T19:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-23-el-czv-bkn",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 19",
+      "titulo": "Estrella Roja vs Kosner Baskonia",
+      "participantes": ["Estrella Roja", "Kosner Baskonia", "Baskonia"],
+      "fechaHora": "2026-12-23T20:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
       ]
     }
   ]
