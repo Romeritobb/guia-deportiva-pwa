@@ -437,11 +437,13 @@
 
     const logoFile = ev.logo || state.logosMap[comp.id];
     if (logoFile) {
+      badge.classList.add('has-logo');
       const img = document.createElement('img');
       img.src = logoFile.startsWith('logos/') || logoFile.startsWith('./') ? logoFile : `./logos/${logoFile}`;
       img.alt = comp.nombre;
       img.loading = 'lazy';
       img.onerror = () => {
+        badge.classList.remove('has-logo');
         badge.textContent = comp.siglas;
       };
       badge.appendChild(img);
