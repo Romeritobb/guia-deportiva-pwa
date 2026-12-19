@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'guia-deportiva-v3';
+const CACHE_VERSION = 'guia-deportiva-v4';
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const DATA_CACHE = `data-${CACHE_VERSION}`;
 
