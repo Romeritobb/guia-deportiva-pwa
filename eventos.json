@@ -1,411 +1,6 @@
 {
-  "actualizado": "2026-12-20T11:05:00+01:00",
+  "actualizado": "2026-12-21T08:26:00+01:00",
   "eventos": [
-    {
-      "id": "2026-12-20-nba-lal-den",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Los Angeles Lakers vs Denver Nuggets",
-      "participantes": ["Los Angeles Lakers", "Denver Nuggets", "LeBron James", "Nikola Jokić"],
-      "fechaHora": "2026-12-20T03:00:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-man-gir",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "BAXI Manresa vs Bàsquet Girona",
-      "participantes": ["BAXI Manresa", "Bàsquet Girona"],
-      "fechaHora": "2026-12-20T12:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-obr-cor",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "Monbus Obradoiro vs Leyma Coruña",
-      "participantes": ["Monbus Obradoiro", "Leyma Coruña"],
-      "fechaHora": "2026-12-20T12:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-val-ten",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "Valencia Basket vs La Laguna Tenerife",
-      "participantes": ["Valencia Basket", "La Laguna Tenerife"],
-      "fechaHora": "2026-12-20T12:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "movistar", "canal": "Movistar Plus+" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-bkn-and",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "Kosner Baskonia vs MoraBanc Andorra",
-      "participantes": ["Kosner Baskonia", "Baskonia", "MoraBanc Andorra"],
-      "fechaHora": "2026-12-20T12:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-sa-fio-bol",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Fiorentina vs Bolonia",
-      "participantes": ["Fiorentina", "Bolonia"],
-      "fechaHora": "2026-12-20T12:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll-ray-mal",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "Rayo Vallecano vs Málaga CF",
-      "participantes": ["Rayo Vallecano", "Málaga CF"],
-      "fechaHora": "2026-12-20T14:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll2-alb-mll",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "Albacete Balompié vs RCD Mallorca",
-      "participantes": ["Albacete Balompié", "RCD Mallorca"],
-      "fechaHora": "2026-12-20T14:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-20-pl-bha-ips",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 16",
-      "titulo": "Brighton & Hove Albion vs Ipswich Town",
-      "participantes": ["Brighton & Hove Albion", "Ipswich Town"],
-      "fechaHora": "2026-12-20T15:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-pl-nfo-eve",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 16",
-      "titulo": "Nottingham Forest vs Everton",
-      "participantes": ["Nottingham Forest", "Everton"],
-      "fechaHora": "2026-12-20T15:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 2" }
-      ]
-    },
-    {
-      "id": "2026-12-20-pl-sun-cry",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 16",
-      "titulo": "Sunderland vs Crystal Palace",
-      "participantes": ["Sunderland", "Crystal Palace"],
-      "fechaHora": "2026-12-20T15:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 3" }
-      ]
-    },
-    {
-      "id": "2026-12-20-sa-tor-cag",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Torino vs Cagliari",
-      "participantes": ["Torino", "Cagliari"],
-      "fechaHora": "2026-12-20T15:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
-      ]
-    },
-    {
-      "id": "2026-12-20-sa-ven-mon",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Venezia vs Monza",
-      "participantes": ["Venezia", "Monza"],
-      "fechaHora": "2026-12-20T15:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
-      ]
-    },
-    {
-      "id": "2026-12-20-bl-scf-vfb",
-      "deporte": "futbol",
-      "competicion": "bundesliga",
-      "jornada": "Jornada 14",
-      "titulo": "SC Friburgo vs VfB Stuttgart",
-      "participantes": ["SC Friburgo", "VfB Stuttgart"],
-      "fechaHora": "2026-12-20T15:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll-cel-atm",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "RC Celta vs Atlético de Madrid",
-      "participantes": ["RC Celta", "Atlético de Madrid"],
-      "fechaHora": "2026-12-20T16:15:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll2-ten-ovi",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "CD Tenerife vs Real Oviedo",
-      "participantes": ["CD Tenerife", "Real Oviedo"],
-      "fechaHora": "2026-12-20T16:15:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-bil-bar",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "Surne Bilbao Basket vs Barça",
-      "participantes": ["Surne Bilbao Basket", "Barça", "FC Barcelona"],
-      "fechaHora": "2026-12-20T17:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN Baloncesto 2" }
-      ]
-    },
-    {
-      "id": "2026-12-20-pl-ars-mun",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 16",
-      "titulo": "Arsenal vs Manchester United",
-      "participantes": ["Arsenal", "Manchester United"],
-      "fechaHora": "2026-12-20T17:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-bl-fcu-tsg",
-      "deporte": "futbol",
-      "competicion": "bundesliga",
-      "jornada": "Jornada 14",
-      "titulo": "Union Berlín vs TSG Hoffenheim",
-      "participantes": ["Union Berlín", "TSG Hoffenheim"],
-      "fechaHora": "2026-12-20T17:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-sa-gen-udi",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Genoa vs Udinese",
-      "participantes": ["Genoa", "Udinese"],
-      "fechaHora": "2026-12-20T18:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll-ala-elc",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "Deportivo Alavés vs Elche CF",
-      "participantes": ["Deportivo Alavés", "Elche CF"],
-      "fechaHora": "2026-12-20T18:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll-get-lev",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "Getafe CF vs Levante UD",
-      "participantes": ["Getafe CF", "Levante UD"],
-      "fechaHora": "2026-12-20T18:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga 2" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll2-and-cad",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "FC Andorra vs Cádiz CF",
-      "participantes": ["FC Andorra", "Cádiz CF"],
-      "fechaHora": "2026-12-20T18:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll2-spo-leg",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "Real Sporting vs CD Leganés",
-      "participantes": ["Real Sporting", "CD Leganés"],
-      "fechaHora": "2026-12-20T18:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-20-acb-zar-rma",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 13",
-      "titulo": "Casademont Zaragoza vs Real Madrid",
-      "participantes": ["Casademont Zaragoza", "Real Madrid"],
-      "fechaHora": "2026-12-20T19:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN Baloncesto" }
-      ]
-    },
-    {
-      "id": "2026-12-20-bl-s04-bmg",
-      "deporte": "futbol",
-      "competicion": "bundesliga",
-      "jornada": "Jornada 14",
-      "titulo": "FC Schalke 04 vs Borussia Mönchengladbach",
-      "participantes": ["FC Schalke 04", "Borussia Mönchengladbach"],
-      "fechaHora": "2026-12-20T19:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-20-sa-ata-nap",
-      "deporte": "futbol",
-      "competicion": "serie-a",
-      "jornada": "Jornada 16",
-      "titulo": "Atalanta vs Nápoles",
-      "participantes": ["Atalanta", "Nápoles"],
-      "fechaHora": "2026-12-20T20:45:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll-dep-rma",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "RC Deportivo de La Coruña vs Real Madrid",
-      "participantes": ["RC Deportivo de La Coruña", "Real Madrid"],
-      "fechaHora": "2026-12-20T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-20-ll2-cas-gra",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "CD Castellón vs Granada CF",
-      "participantes": ["CD Castellón", "Granada CF"],
-      "fechaHora": "2026-12-20T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-20-nba-hou-tor",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Houston Rockets vs Toronto Raptors",
-      "participantes": ["Houston Rockets", "Toronto Raptors"],
-      "fechaHora": "2026-12-20T21:30:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
     {
       "id": "2026-12-21-nba-okc-atl",
       "deporte": "baloncesto",
@@ -510,6 +105,45 @@
       "duracionMin": 125,
       "emisiones": [
         { "plataforma": "movistar", "canal": "#Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-nyk-sas",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "New York Knicks vs San Antonio Spurs",
+      "participantes": ["New York Knicks", "San Antonio Spurs", "Victor Wembanyama"],
+      "fechaHora": "2026-12-25T18:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-bos-mia",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Boston Celtics vs Miami Heat",
+      "participantes": ["Boston Celtics", "Miami Heat"],
+      "fechaHora": "2026-12-25T20:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-25-nba-lal-phi",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Los Angeles Lakers vs Philadelphia 76ers",
+      "participantes": ["Los Angeles Lakers", "Philadelphia 76ers", "LeBron James", "Joel Embiid"],
+      "fechaHora": "2026-12-25T23:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
       ]
     }
   ]
