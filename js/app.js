@@ -38,6 +38,9 @@
     btnRefresh: document.getElementById('btnRefresh'),
     refreshIcon: document.getElementById('refreshIcon'),
     btnInstall: document.getElementById('btnInstall'),
+    installModal: document.getElementById('installModal'),
+    btnCloseInstallModal: document.getElementById('btnCloseInstallModal'),
+    btnInstallModalOk: document.getElementById('btnInstallModalOk'),
     statusBanner: document.getElementById('statusBanner'),
     statusBannerText: document.getElementById('statusBannerText'),
     btnBannerRetry: document.getElementById('btnBannerRetry'),
@@ -45,6 +48,8 @@
     btnClearSearch: document.getElementById('btnClearSearch'),
     compSelect: document.getElementById('compSelect'),
     dayPills: document.getElementById('dayPills'),
+    dayPill3: document.getElementById('dayPill3'),
+    dayPill4: document.getElementById('dayPill4'),
     sportPills: document.getElementById('sportPills'),
     platformPills: document.getElementById('platformPills'),
     summaryText: document.getElementById('summaryText'),
@@ -72,9 +77,10 @@
     hour12: false
   });
 
-  const madridWeekdayShortFmt = new Intl.DateTimeFormat('en-US', {
+  const madridShortDayFmt = new Intl.DateTimeFormat('es-ES', {
     timeZone: MADRID_TZ,
-    weekday: 'short'
+    weekday: 'short',
+    day: 'numeric'
   });
 
   const madridDayHeadingFmt = new Intl.DateTimeFormat('es-ES', {
@@ -138,30 +144,34 @@
 
   function getDayWindowKeys(now) {
     const todayKey = getMadridParts(now).dateKey;
-    const tomorrowKey = shiftDateKey(todayKey, 1);
-
-    const weekdayMap = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
-    const weekday = weekdayMap[madridWeekdayShortFmt.format(now)] || 1;
-
-    let satKey;
-    let sunKey;
-    if (weekday === 6) {
-      satKey = todayKey;
-      sunKey = shiftDateKey(todayKey, 1);
-    } else if (weekday === 7) {
-      satKey = shiftDateKey(todayKey, -1);
-      sunKey = todayKey;
-    } else {
-      const daysUntilSat = 6 - weekday;
-      satKey = shiftDateKey(todayKey, daysUntilSat);
-      sunKey = shiftDateKey(satKey, 1);
-    }
-
     return {
       todayKey,
-      tomorrowKey,
-      weekendKeys: new Set([satKey, sunKey])
+      tomorrowKey: shiftDateKey(todayKey, 1),
+      dayAfterKey: shiftDateKey(todayKey, 2),
+      day3Key: shiftDateKey(todayKey, 3),
+      day4Key: shiftDateKey(todayKey, 4)
     };
+  }
+
+  function formatShortDayPill(dateKey) {
+    const [y, m, d] = dateKey.split('-').map(Number);
+    const noonDate = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+    const parts = madridShortDayFmt.formatToParts(noonDate);
+    const wdRaw = (parts.find((p) => p.type === 'weekday')?.value || '').replace(/\./g, '').trim();
+    const dayNum = parts.find((p) => p.type === 'day')?.value || String(d);
+    const wdCap = wdRaw ? wdRaw.charAt(0).toUpperCase() + wdRaw.slice(1) : '';
+    return `${wdCap} ${dayNum}`.trim();
+  }
+
+  function updateDayPillLabels(dayWindow) {
+    if (els.dayPill3) {
+      els.dayPill3.textContent = formatShortDayPill(dayWindow.day3Key);
+      els.dayPill3.title = formatDayHeading(dayWindow.day3Key, dayWindow);
+    }
+    if (els.dayPill4) {
+      els.dayPill4.textContent = formatShortDayPill(dayWindow.day4Key);
+      els.dayPill4.title = formatDayHeading(dayWindow.day4Key, dayWindow);
+    }
   }
 
   function normalizeText(value) {
@@ -295,6 +305,9 @@
     if (dateKey === dayWindow.tomorrowKey) {
       return `Mañana · ${formatted}`;
     }
+    if (dateKey === dayWindow.dayAfterKey) {
+      return `Pasado · ${formatted}`;
+    }
     return formatted;
   }
 
@@ -398,7 +411,9 @@
       if (!f.onlyLive) {
         if (f.day === 'hoy' && ev._dateKey !== dayWindow.todayKey) return false;
         if (f.day === 'manana' && ev._dateKey !== dayWindow.tomorrowKey) return false;
-        if (f.day === 'finde' && !dayWindow.weekendKeys.has(ev._dateKey)) return false;
+        if (f.day === 'pasado' && ev._dateKey !== dayWindow.dayAfterKey) return false;
+        if (f.day === 'dia3' && ev._dateKey !== dayWindow.day3Key) return false;
+        if (f.day === 'dia4' && ev._dateKey !== dayWindow.day4Key) return false;
         if (f.day === 'todos' && !f.includePast && ev._dateKey < dayWindow.todayKey) return false;
       }
 
@@ -653,6 +668,7 @@
     const dayWindow = getDayWindowKeys(now);
 
     updateClockAndCounts(now);
+    updateDayPillLabels(dayWindow);
     syncFilterControlsUI();
     renderStatusBanner();
 
@@ -684,7 +700,7 @@
         p.textContent = 'Pulsa la estrella ☆ en cualquier partido para guardarlo en Mi agenda o limpia los filtros activos.';
       } else {
         h2.textContent = 'No hay eventos que coincidan con tu selección';
-        p.textContent = 'Prueba otro día (como "Fin de semana" o "Todos"), cambia de competición o limpia la búsqueda.';
+        p.textContent = 'Prueba otro día (como "Mañana", "Pasado" o "Todos"), cambia de competición o limpia la búsqueda.';
       }
 
       const btn = document.createElement('button');
@@ -819,6 +835,46 @@
     }
   }
 
+  function isStandaloneMode() {
+    return (
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true
+    );
+  }
+
+  function updateInstallButtonVisibility() {
+    if (!els.btnInstall) return;
+    els.btnInstall.hidden = isStandaloneMode();
+  }
+
+  function detectClientPlatform() {
+    const ua = navigator.userAgent || '';
+    const isIos =
+      /iPhone|iPad|iPod/i.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (isIos) return 'ios';
+    if (/Android/i.test(ua)) return 'android';
+    return 'desktop';
+  }
+
+  function openInstallModal() {
+    if (!els.installModal) return;
+    const os = detectClientPlatform();
+    for (const step of els.installModal.querySelectorAll('.install-step')) {
+      step.classList.toggle('is-current', step.dataset.os === os);
+    }
+    els.installModal.hidden = false;
+    els.btnInstallModalOk.focus();
+  }
+
+  function closeInstallModal() {
+    if (!els.installModal) return;
+    els.installModal.hidden = true;
+    if (els.btnInstall && !els.btnInstall.hidden) {
+      els.btnInstall.focus();
+    }
+  }
+
   function bindEvents() {
     els.dayPills.addEventListener('click', (e) => {
       const btn = e.target.closest('button[data-day]');
@@ -899,16 +955,39 @@
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       state.deferredInstallPrompt = e;
-      els.btnInstall.hidden = false;
+      updateInstallButtonVisibility();
     });
 
     els.btnInstall.addEventListener('click', async () => {
-      if (!state.deferredInstallPrompt) return;
-      state.deferredInstallPrompt.prompt();
-      await state.deferredInstallPrompt.userChoice;
-      state.deferredInstallPrompt = null;
-      els.btnInstall.hidden = true;
+      if (state.deferredInstallPrompt) {
+        state.deferredInstallPrompt.prompt();
+        const choice = await state.deferredInstallPrompt.userChoice;
+        state.deferredInstallPrompt = null;
+        if (choice && choice.outcome === 'accepted') {
+          els.btnInstall.hidden = true;
+        } else {
+          updateInstallButtonVisibility();
+        }
+        return;
+      }
+      openInstallModal();
     });
+
+    els.btnCloseInstallModal.addEventListener('click', closeInstallModal);
+    els.btnInstallModalOk.addEventListener('click', closeInstallModal);
+    els.installModal.addEventListener('click', (e) => {
+      if (e.target === els.installModal) closeInstallModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !els.installModal.hidden) {
+        closeInstallModal();
+      }
+    });
+
+    const standaloneMq = window.matchMedia('(display-mode: standalone)');
+    if (standaloneMq && typeof standaloneMq.addEventListener === 'function') {
+      standaloneMq.addEventListener('change', updateInstallButtonVisibility);
+    }
 
     window.addEventListener('appinstalled', () => {
       state.deferredInstallPrompt = null;
@@ -927,6 +1006,7 @@
   }
 
   async function init() {
+    updateInstallButtonVisibility();
     bindEvents();
     registerServiceWorker();
     await loadLogosMap();
