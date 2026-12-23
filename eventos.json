@@ -1,86 +1,6 @@
 {
-  "actualizado": "2026-12-21T08:26:00+01:00",
+  "actualizado": "2026-12-23T11:35:00+01:00",
   "eventos": [
-    {
-      "id": "2026-12-21-nba-okc-atl",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Oklahoma City Thunder vs Atlanta Hawks",
-      "participantes": ["Oklahoma City Thunder", "Atlanta Hawks"],
-      "fechaHora": "2026-12-21T01:00:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-21-ll2-celb-eld",
-      "deporte": "futbol",
-      "competicion": "laliga-hypermotion",
-      "jornada": "Jornada 19",
-      "titulo": "RC Celta Fortuna vs CD Eldense",
-      "participantes": ["RC Celta Fortuna", "CD Eldense"],
-      "fechaHora": "2026-12-21T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
-      ]
-    },
-    {
-      "id": "2026-12-21-ll-ath-bet",
-      "deporte": "futbol",
-      "competicion": "laliga-ea-sports",
-      "jornada": "Jornada 17",
-      "titulo": "Athletic Club vs Real Betis",
-      "participantes": ["Athletic Club", "Real Betis"],
-      "fechaHora": "2026-12-21T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
-      ]
-    },
-    {
-      "id": "2026-12-21-pl-che-avl",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 16",
-      "titulo": "Chelsea vs Aston Villa",
-      "participantes": ["Chelsea", "Aston Villa"],
-      "fechaHora": "2026-12-21T21:00:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
-      ]
-    },
-    {
-      "id": "2026-12-22-nba-nyk-cle",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "New York Knicks vs Cleveland Cavaliers",
-      "participantes": ["New York Knicks", "Cleveland Cavaliers"],
-      "fechaHora": "2026-12-22T01:00:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-22-el-vir-rma",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 19",
-      "titulo": "Virtus Bolonia vs Real Madrid",
-      "participantes": ["Virtus Bolonia", "Real Madrid"],
-      "fechaHora": "2026-12-22T20:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "#Vamos" }
-      ]
-    },
     {
       "id": "2026-12-23-nba-dal-gsw",
       "deporte": "baloncesto",
@@ -141,6 +61,320 @@
       "titulo": "Los Angeles Lakers vs Philadelphia 76ers",
       "participantes": ["Los Angeles Lakers", "Philadelphia 76ers", "LeBron James", "Joel Embiid"],
       "fechaHora": "2026-12-25T23:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-nba-min-okc",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "participantes": ["Minnesota Timberwolves", "Oklahoma City Thunder", "Anthony Edwards", "Shai Gilgeous-Alexander"],
+      "fechaHora": "2026-12-26T02:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-nba-gsw-den",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "NBA Christmas Day",
+      "titulo": "Golden State Warriors vs Denver Nuggets",
+      "participantes": ["Golden State Warriors", "Denver Nuggets", "Stephen Curry", "Nikola Jokić"],
+      "fechaHora": "2026-12-26T04:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-avl-lee",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Aston Villa vs Leeds United",
+      "participantes": ["Aston Villa", "Leeds United"],
+      "fechaHora": "2026-12-26T13:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-eve-sun",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Everton vs Sunderland",
+      "participantes": ["Everton", "Sunderland"],
+      "fechaHora": "2026-12-26T16:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-ful-bha",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Fulham vs Brighton & Hove Albion",
+      "participantes": ["Fulham", "Brighton & Hove Albion"],
+      "fechaHora": "2026-12-26T16:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-ips-bre",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Ipswich Town vs Brentford",
+      "participantes": ["Ipswich Town", "Brentford"],
+      "fechaHora": "2026-12-26T16:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-tot-bou",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Tottenham Hotspur vs AFC Bournemouth",
+      "participantes": ["Tottenham Hotspur", "AFC Bournemouth"],
+      "fechaHora": "2026-12-26T16:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-hul-liv",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Hull City vs Liverpool",
+      "participantes": ["Hull City", "Liverpool"],
+      "fechaHora": "2026-12-26T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-26-nba-por-was",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Portland Trail Blazers vs Washington Wizards",
+      "participantes": ["Portland Trail Blazers", "Washington Wizards"],
+      "fechaHora": "2026-12-26T19:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-26-pl-new-mci",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17 · Boxing Day",
+      "titulo": "Newcastle United vs Manchester City",
+      "participantes": ["Newcastle United", "Manchester City"],
+      "fechaHora": "2026-12-26T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" },
+        { "plataforma": "movistar", "canal": "Movistar Plus+" }
+      ]
+    },
+    {
+      "id": "2026-12-27-nba-cha-mia",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Charlotte Hornets vs Miami Heat",
+      "participantes": ["Charlotte Hornets", "Miami Heat"],
+      "fechaHora": "2026-12-27T00:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-bkn-bre",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "Baskonia vs Río Breogán",
+      "participantes": ["Baskonia", "Río Breogán"],
+      "fechaHora": "2026-12-27T12:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-jov-man",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "Joventut Badalona vs BAXI Manresa",
+      "participantes": ["Joventut Badalona", "BAXI Manresa"],
+      "fechaHora": "2026-12-27T12:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-ten-bil",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "La Laguna Tenerife vs Surne Bilbao Basket",
+      "participantes": ["La Laguna Tenerife", "Surne Bilbao Basket"],
+      "fechaHora": "2026-12-27T13:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-pl-cov-che",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17",
+      "titulo": "Coventry City vs Chelsea",
+      "participantes": ["Coventry City", "Chelsea"],
+      "fechaHora": "2026-12-27T15:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-cor-uni",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "Leyma Coruña vs Unicaja",
+      "participantes": ["Leyma Coruña", "Unicaja"],
+      "fechaHora": "2026-12-27T16:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-bur-zar",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "San Pablo Burgos vs Casademont Zaragoza",
+      "participantes": ["San Pablo Burgos", "Casademont Zaragoza"],
+      "fechaHora": "2026-12-27T16:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-and-lle",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "MoraBanc Andorra vs Hiopos Lleida",
+      "participantes": ["MoraBanc Andorra", "Hiopos Lleida"],
+      "fechaHora": "2026-12-27T17:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-pl-mun-nfo",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17",
+      "titulo": "Manchester United vs Nottingham Forest",
+      "participantes": ["Manchester United", "Nottingham Forest"],
+      "fechaHora": "2026-12-27T17:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-gir-val",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "Bàsquet Girona vs Valencia Basket",
+      "participantes": ["Bàsquet Girona", "Valencia Basket"],
+      "fechaHora": "2026-12-27T19:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-obr-mur",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14",
+      "titulo": "Monbus Obradoiro vs UCAM Murcia",
+      "participantes": ["Monbus Obradoiro", "UCAM Murcia"],
+      "fechaHora": "2026-12-27T19:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-27-pl-cry-ars",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 17",
+      "titulo": "Crystal Palace vs Arsenal",
+      "participantes": ["Crystal Palace", "Arsenal"],
+      "fechaHora": "2026-12-27T20:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-27-acb-bar-rma",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 14 · El Clásico",
+      "titulo": "Barça vs Real Madrid",
+      "participantes": ["Barça", "FC Barcelona", "Real Madrid"],
+      "fechaHora": "2026-12-27T21:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" },
+        { "plataforma": "movistar", "canal": "Movistar Plus+" }
+      ]
+    },
+    {
+      "id": "2026-12-27-nba-okc-hou",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Oklahoma City Thunder vs Houston Rockets",
+      "participantes": ["Oklahoma City Thunder", "Houston Rockets"],
+      "fechaHora": "2026-12-27T21:00:00+01:00",
       "duracionMin": 150,
       "emisiones": [
         { "plataforma": "dazn", "canal": "DAZN" }
