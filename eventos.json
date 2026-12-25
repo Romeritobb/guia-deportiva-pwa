@@ -1,32 +1,6 @@
 {
-  "actualizado": "2026-12-23T11:35:00+01:00",
+  "actualizado": "2026-12-25T14:25:00+01:00",
   "eventos": [
-    {
-      "id": "2026-12-23-nba-dal-gsw",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Dallas Mavericks vs Golden State Warriors",
-      "participantes": ["Dallas Mavericks", "Golden State Warriors", "Stephen Curry"],
-      "fechaHora": "2026-12-23T04:30:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-23-el-czv-bkn",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 19",
-      "titulo": "Estrella Roja vs Kosner Baskonia",
-      "participantes": ["Estrella Roja", "Kosner Baskonia", "Baskonia"],
-      "fechaHora": "2026-12-23T20:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "#Vamos" }
-      ]
-    },
     {
       "id": "2026-12-25-nba-nyk-sas",
       "deporte": "baloncesto",
@@ -378,6 +352,84 @@
       "duracionMin": 150,
       "emisiones": [
         { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-29-nba-min-den",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Minnesota Timberwolves vs Denver Nuggets",
+      "participantes": ["Minnesota Timberwolves", "Denver Nuggets", "Anthony Edwards", "Nikola Jokić"],
+      "fechaHora": "2026-12-29T04:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-29-el-rma-dub",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 20",
+      "titulo": "Real Madrid vs Dubai Basketball",
+      "participantes": ["Real Madrid", "Dubai Basketball"],
+      "fechaHora": "2026-12-29T20:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
+      ]
+    },
+    {
+      "id": "2026-12-29-el-bkn-val",
+      "deporte": "baloncesto",
+      "competicion": "euroliga",
+      "jornada": "Jornada 20",
+      "titulo": "Kosner Baskonia vs Valencia Basket",
+      "participantes": ["Kosner Baskonia", "Baskonia", "Valencia Basket"],
+      "fechaHora": "2026-12-29T20:30:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        { "plataforma": "movistar", "canal": "#Vamos / M+ Deportes" }
+      ]
+    },
+    {
+      "id": "2026-12-29-pl-hul-lee",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 18",
+      "titulo": "Hull City vs Leeds United",
+      "participantes": ["Hull City", "Leeds United"],
+      "fechaHora": "2026-12-29T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN" }
+      ]
+    },
+    {
+      "id": "2026-12-29-pl-tot-bha",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 18",
+      "titulo": "Tottenham Hotspur vs Brighton & Hove Albion",
+      "participantes": ["Tottenham Hotspur", "Brighton & Hove Albion"],
+      "fechaHora": "2026-12-29T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
+      ]
+    },
+    {
+      "id": "2026-12-29-pl-eve-mci",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 18",
+      "titulo": "Everton vs Manchester City",
+      "participantes": ["Everton", "Manchester City"],
+      "fechaHora": "2026-12-29T21:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        { "plataforma": "dazn", "canal": "DAZN 1" }
       ]
     }
   ]
