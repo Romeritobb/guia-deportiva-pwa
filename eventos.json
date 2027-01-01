@@ -1,199 +1,42 @@
 {
-  "actualizado": "2026-12-30T13:10:00+01:00",
+  "actualizado": "2027-01-01T20:58:00+01:00",
   "eventos": [
-    {
-      "id": "2026-12-30-nba-phi-phx",
-      "deporte": "baloncesto",
-      "competicion": "nba",
-      "jornada": "Temporada Regular",
-      "titulo": "Philadelphia 76ers vs Phoenix Suns",
-      "participantes": ["Philadelphia 76ers", "Phoenix Suns", "Joel Embiid"],
-      "fechaHora": "2026-12-30T03:00:00+01:00",
-      "duracionMin": 150,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-acb-bil-lle",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 15",
-      "titulo": "Surne Bilbao Basket vs Hiopos Lleida",
-      "participantes": ["Surne Bilbao Basket", "Hiopos Lleida"],
-      "fechaHora": "2026-12-30T18:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-acb-bre-cor",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 15",
-      "titulo": "Río Breogán vs Leyma Coruña",
-      "participantes": ["Río Breogán", "Leyma Coruña"],
-      "fechaHora": "2026-12-30T18:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-el-efe-bar",
-      "deporte": "baloncesto",
-      "competicion": "euroliga",
-      "jornada": "Jornada 20",
-      "titulo": "Anadolu Efes vs FC Barcelona",
-      "participantes": ["Anadolu Efes", "FC Barcelona", "Barça"],
-      "fechaHora": "2026-12-30T18:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+ / #Vamos" }
-      ]
-    },
-    {
-      "id": "2026-12-30-acb-gir-and",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 15",
-      "titulo": "Bàsquet Girona vs MoraBanc Andorra",
-      "participantes": ["Bàsquet Girona", "MoraBanc Andorra"],
-      "fechaHora": "2026-12-30T19:30:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-cov-bre",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Coventry City vs Brentford",
-      "participantes": ["Coventry City", "Brentford"],
-      "fechaHora": "2026-12-30T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-cry-bou",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Crystal Palace vs AFC Bournemouth",
-      "participantes": ["Crystal Palace", "AFC Bournemouth"],
-      "fechaHora": "2026-12-30T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-ful-ars",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Fulham vs Arsenal",
-      "participantes": ["Fulham", "Arsenal"],
-      "fechaHora": "2026-12-30T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-mun-sun",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Manchester United vs Sunderland",
-      "participantes": ["Manchester United", "Sunderland"],
-      "fechaHora": "2026-12-30T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 2" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-new-nfo",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Newcastle United vs Nottingham Forest",
-      "participantes": ["Newcastle United", "Nottingham Forest"],
-      "fechaHora": "2026-12-30T20:30:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-acb-uni-obr",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 15",
-      "titulo": "Unicaja vs Monbus Obradoiro",
-      "participantes": ["Unicaja", "Monbus Obradoiro"],
-      "fechaHora": "2026-12-30T21:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-acb-mur-jov",
-      "deporte": "baloncesto",
-      "competicion": "liga-endesa",
-      "jornada": "Jornada 15",
-      "titulo": "UCAM Murcia vs Joventut Badalona",
-      "participantes": ["UCAM Murcia", "Joventut Badalona"],
-      "fechaHora": "2026-12-30T21:00:00+01:00",
-      "duracionMin": 125,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-avl-liv",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Aston Villa vs Liverpool",
-      "participantes": ["Aston Villa", "Liverpool"],
-      "fechaHora": "2026-12-30T21:15:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
-      ]
-    },
-    {
-      "id": "2026-12-30-pl-ips-che",
-      "deporte": "futbol",
-      "competicion": "premier-league",
-      "jornada": "Jornada 18",
-      "titulo": "Ipswich Town vs Chelsea",
-      "participantes": ["Ipswich Town", "Chelsea"],
-      "fechaHora": "2026-12-30T21:15:00+01:00",
-      "duracionMin": 120,
-      "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 2" }
-      ]
-    },
     {
       "id": "2027-01-01-pl-lee-eve",
       "deporte": "futbol",
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Leeds United vs Everton",
-      "participantes": ["Leeds United", "Everton"],
+      "participantes": [
+        "Leeds United",
+        "Everton"
+      ],
       "fechaHora": "2027-01-01T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-nba-dal-hou",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Dallas Mavericks vs Houston Rockets",
+      "participantes": [
+        "Dallas Mavericks",
+        "Houston Rockets"
+      ],
+      "fechaHora": "2027-01-02T02:30:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -202,12 +45,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Cagliari vs Génova",
-      "participantes": ["Cagliari", "Génova"],
+      "participantes": [
+        "Cagliari",
+        "Génova"
+      ],
       "fechaHora": "2027-01-02T12:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -216,11 +68,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Brighton & Hove Albion vs Manchester United",
-      "participantes": ["Brighton & Hove Albion", "Manchester United"],
+      "participantes": [
+        "Brighton & Hove Albion",
+        "Manchester United"
+      ],
       "fechaHora": "2027-01-02T13:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     },
     {
@@ -229,12 +87,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Rayo Vallecano vs Atlético de Madrid",
-      "participantes": ["Rayo Vallecano", "Atlético de Madrid"],
+      "participantes": [
+        "Rayo Vallecano",
+        "Atlético de Madrid"
+      ],
       "fechaHora": "2027-01-02T14:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -243,12 +110,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "SD Eibar vs Real Sociedad B",
-      "participantes": ["SD Eibar", "Real Sociedad B"],
+      "participantes": [
+        "SD Eibar",
+        "Real Sociedad B"
+      ],
       "fechaHora": "2027-01-02T14:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -257,12 +133,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Fiorentina vs Lazio",
-      "participantes": ["Fiorentina", "Lazio"],
+      "participantes": [
+        "Fiorentina",
+        "Lazio"
+      ],
       "fechaHora": "2027-01-02T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -271,12 +156,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Torino vs Venezia",
-      "participantes": ["Torino", "Venezia"],
+      "participantes": [
+        "Torino",
+        "Venezia"
+      ],
       "fechaHora": "2027-01-02T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 3"
+        }
       ]
     },
     {
@@ -285,11 +179,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Arsenal vs Ipswich Town",
-      "participantes": ["Arsenal", "Ipswich Town"],
+      "participantes": [
+        "Arsenal",
+        "Ipswich Town"
+      ],
       "fechaHora": "2027-01-02T16:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     },
     {
@@ -298,11 +198,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Brentford vs Crystal Palace",
-      "participantes": ["Brentford", "Crystal Palace"],
+      "participantes": [
+        "Brentford",
+        "Crystal Palace"
+      ],
       "fechaHora": "2027-01-02T16:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -311,11 +217,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Liverpool vs Coventry City",
-      "participantes": ["Liverpool", "Coventry City"],
+      "participantes": [
+        "Liverpool",
+        "Coventry City"
+      ],
       "fechaHora": "2027-01-02T16:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 2"
+        }
       ]
     },
     {
@@ -324,11 +236,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Nottingham Forest vs Fulham",
-      "participantes": ["Nottingham Forest", "Fulham"],
+      "participantes": [
+        "Nottingham Forest",
+        "Fulham"
+      ],
       "fechaHora": "2027-01-02T16:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -337,11 +255,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Sunderland vs Hull City",
-      "participantes": ["Sunderland", "Hull City"],
+      "participantes": [
+        "Sunderland",
+        "Hull City"
+      ],
       "fechaHora": "2027-01-02T16:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -350,12 +274,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Levante UD vs Valencia CF",
-      "participantes": ["Levante UD", "Valencia CF"],
+      "participantes": [
+        "Levante UD",
+        "Valencia CF"
+      ],
       "fechaHora": "2027-01-02T16:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -364,12 +297,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Girona FC vs CE Sabadell",
-      "participantes": ["Girona FC", "CE Sabadell"],
+      "participantes": [
+        "Girona FC",
+        "CE Sabadell"
+      ],
       "fechaHora": "2027-01-02T16:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -378,11 +320,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Brest vs Olympique de Marsella",
-      "participantes": ["Brest", "Olympique de Marsella"],
+      "participantes": [
+        "Brest",
+        "Olympique de Marsella"
+      ],
       "fechaHora": "2027-01-02T17:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 4"
+        }
       ]
     },
     {
@@ -391,12 +339,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "AS Roma vs Frosinone",
-      "participantes": ["AS Roma", "Frosinone"],
+      "participantes": [
+        "AS Roma",
+        "Frosinone"
+      ],
       "fechaHora": "2027-01-02T18:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -405,11 +362,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Monbus Obradoiro vs Valencia Basket",
-      "participantes": ["Monbus Obradoiro", "Valencia Basket"],
+      "participantes": [
+        "Monbus Obradoiro",
+        "Valencia Basket"
+      ],
       "fechaHora": "2027-01-02T18:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -418,11 +381,17 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Real Sociedad vs CA Osasuna",
-      "participantes": ["Real Sociedad", "CA Osasuna"],
+      "participantes": [
+        "Real Sociedad",
+        "CA Osasuna"
+      ],
       "fechaHora": "2027-01-02T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -431,12 +400,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Real Valladolid vs Burgos CF",
-      "participantes": ["Real Valladolid", "Burgos CF"],
+      "participantes": [
+        "Real Valladolid",
+        "Burgos CF"
+      ],
       "fechaHora": "2027-01-02T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -445,11 +423,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "AFC Bournemouth vs Aston Villa",
-      "participantes": ["AFC Bournemouth", "Aston Villa"],
+      "participantes": [
+        "AFC Bournemouth",
+        "Aston Villa"
+      ],
       "fechaHora": "2027-01-02T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     },
     {
@@ -458,11 +442,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Unicaja vs Surne Bilbao Basket",
-      "participantes": ["Unicaja", "Surne Bilbao Basket"],
+      "participantes": [
+        "Unicaja",
+        "Surne Bilbao Basket"
+      ],
       "fechaHora": "2027-01-02T19:30:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -471,12 +461,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "AC Monza vs AC Milan",
-      "participantes": ["AC Monza", "AC Milan"],
+      "participantes": [
+        "AC Monza",
+        "AC Milan"
+      ],
       "fechaHora": "2027-01-02T20:45:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -485,12 +484,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18 · Derbi catalán",
       "titulo": "RCD Espanyol vs FC Barcelona",
-      "participantes": ["RCD Espanyol", "FC Barcelona"],
+      "participantes": [
+        "RCD Espanyol",
+        "FC Barcelona"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -499,12 +507,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Granada CF vs UD Almería",
-      "participantes": ["Granada CF", "UD Almería"],
+      "participantes": [
+        "Granada CF",
+        "UD Almería"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -513,11 +530,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15 · Derbi Costa Azul",
       "titulo": "AS Mónaco vs Niza",
-      "participantes": ["AS Mónaco", "Niza"],
+      "participantes": [
+        "AS Mónaco",
+        "Niza"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 3"
+        }
       ]
     },
     {
@@ -526,11 +549,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Lorient vs Auxerre",
-      "participantes": ["Lorient", "Auxerre"],
+      "participantes": [
+        "Lorient",
+        "Auxerre"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 4"
+        }
       ]
     },
     {
@@ -539,11 +568,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Toulouse vs Angers",
-      "participantes": ["Toulouse", "Angers"],
+      "participantes": [
+        "Toulouse",
+        "Angers"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 5" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 5"
+        }
       ]
     },
     {
@@ -552,11 +587,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Troyes vs Rennes",
-      "participantes": ["Troyes", "Rennes"],
+      "participantes": [
+        "Troyes",
+        "Rennes"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 6" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 6"
+        }
       ]
     },
     {
@@ -565,12 +606,41 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Real Madrid vs La Laguna Tenerife",
-      "participantes": ["Real Madrid", "La Laguna Tenerife"],
+      "participantes": [
+        "Real Madrid",
+        "La Laguna Tenerife"
+      ],
       "fechaHora": "2027-01-02T21:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "movistar", "canal": "Movistar Plus+" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "Movistar Plus+"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-nba-den-nyk",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Denver Nuggets vs New York Knicks",
+      "participantes": [
+        "Denver Nuggets",
+        "New York Knicks",
+        "Nikola Jokić"
+      ],
+      "fechaHora": "2027-01-02T23:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -579,11 +649,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Río Breogán vs UCAM Murcia",
-      "participantes": ["Río Breogán", "UCAM Murcia"],
+      "participantes": [
+        "Río Breogán",
+        "UCAM Murcia"
+      ],
       "fechaHora": "2027-01-03T12:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -592,11 +668,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Hiopos Lleida vs Bàsquet Girona",
-      "participantes": ["Hiopos Lleida", "Bàsquet Girona"],
+      "participantes": [
+        "Hiopos Lleida",
+        "Bàsquet Girona"
+      ],
       "fechaHora": "2027-01-03T12:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -605,11 +687,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "MoraBanc Andorra vs San Pablo Burgos",
-      "participantes": ["MoraBanc Andorra", "San Pablo Burgos"],
+      "participantes": [
+        "MoraBanc Andorra",
+        "San Pablo Burgos"
+      ],
       "fechaHora": "2027-01-03T12:30:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -618,12 +706,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Inter de Milán vs Sassuolo",
-      "participantes": ["Inter de Milán", "Sassuolo"],
+      "participantes": [
+        "Inter de Milán",
+        "Sassuolo"
+      ],
       "fechaHora": "2027-01-03T12:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -632,12 +729,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Villarreal CF vs Sevilla FC",
-      "participantes": ["Villarreal CF", "Sevilla FC"],
+      "participantes": [
+        "Villarreal CF",
+        "Sevilla FC"
+      ],
       "fechaHora": "2027-01-03T14:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -646,12 +752,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Córdoba CF vs FC Andorra",
-      "participantes": ["Córdoba CF", "FC Andorra"],
+      "participantes": [
+        "Córdoba CF",
+        "FC Andorra"
+      ],
       "fechaHora": "2027-01-03T14:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -660,11 +775,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Chelsea vs Newcastle United",
-      "participantes": ["Chelsea", "Newcastle United"],
+      "participantes": [
+        "Chelsea",
+        "Newcastle United"
+      ],
       "fechaHora": "2027-01-03T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     },
     {
@@ -673,12 +794,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Como vs Lecce",
-      "participantes": ["Como", "Lecce"],
+      "participantes": [
+        "Como",
+        "Lecce"
+      ],
       "fechaHora": "2027-01-03T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 3"
+        }
       ]
     },
     {
@@ -687,12 +817,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Udinese vs Atalanta",
-      "participantes": ["Udinese", "Atalanta"],
+      "participantes": [
+        "Udinese",
+        "Atalanta"
+      ],
       "fechaHora": "2027-01-03T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -701,11 +840,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Le Mans vs Olympique de Lyon",
-      "participantes": ["Le Mans", "Olympique de Lyon"],
+      "participantes": [
+        "Le Mans",
+        "Olympique de Lyon"
+      ],
       "fechaHora": "2027-01-03T15:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 4"
+        }
       ]
     },
     {
@@ -714,12 +859,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18 · Derbi madrileño",
       "titulo": "Real Madrid vs Getafe CF",
-      "participantes": ["Real Madrid", "Getafe CF"],
+      "participantes": [
+        "Real Madrid",
+        "Getafe CF"
+      ],
       "fechaHora": "2027-01-03T16:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "movistar", "canal": "Movistar Plus+" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "movistar",
+          "canal": "Movistar Plus+"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -728,12 +882,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Cádiz CF vs Albacete Balompié",
-      "participantes": ["Cádiz CF", "Albacete Balompié"],
+      "participantes": [
+        "Cádiz CF",
+        "Albacete Balompié"
+      ],
       "fechaHora": "2027-01-03T16:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -742,11 +905,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Joventut Badalona vs Leyma Coruña",
-      "participantes": ["Joventut Badalona", "Leyma Coruña"],
+      "participantes": [
+        "Joventut Badalona",
+        "Leyma Coruña"
+      ],
       "fechaHora": "2027-01-03T17:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -755,11 +924,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Lille vs Estrasburgo",
-      "participantes": ["Lille", "Estrasburgo"],
+      "participantes": [
+        "Lille",
+        "Estrasburgo"
+      ],
       "fechaHora": "2027-01-03T17:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 3"
+        }
       ]
     },
     {
@@ -768,11 +943,17 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Paris FC vs Le Havre",
-      "participantes": ["Paris FC", "Le Havre"],
+      "participantes": [
+        "Paris FC",
+        "Le Havre"
+      ],
       "fechaHora": "2027-01-03T17:15:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 4" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 4"
+        }
       ]
     },
     {
@@ -781,11 +962,17 @@
       "competicion": "premier-league",
       "jornada": "Jornada 19",
       "titulo": "Manchester City vs Tottenham Hotspur",
-      "participantes": ["Manchester City", "Tottenham Hotspur"],
+      "participantes": [
+        "Manchester City",
+        "Tottenham Hotspur"
+      ],
       "fechaHora": "2027-01-03T17:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     },
     {
@@ -794,12 +981,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Parma vs Nápoles",
-      "participantes": ["Parma", "Nápoles"],
+      "participantes": [
+        "Parma",
+        "Nápoles"
+      ],
       "fechaHora": "2027-01-03T18:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -808,11 +1004,17 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Casademont Zaragoza vs BAXI Manresa",
-      "participantes": ["Casademont Zaragoza", "BAXI Manresa"],
+      "participantes": [
+        "Casademont Zaragoza",
+        "BAXI Manresa"
+      ],
       "fechaHora": "2027-01-03T18:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
       ]
     },
     {
@@ -821,12 +1023,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Málaga CF vs Elche CF",
-      "participantes": ["Málaga CF", "Elche CF"],
+      "participantes": [
+        "Málaga CF",
+        "Elche CF"
+      ],
       "fechaHora": "2027-01-03T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -835,11 +1046,17 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18",
       "titulo": "Racing de Santander vs Athletic Club",
-      "participantes": ["Racing de Santander", "Athletic Club"],
+      "participantes": [
+        "Racing de Santander",
+        "Athletic Club"
+      ],
       "fechaHora": "2027-01-03T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 5" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 5"
+        }
       ]
     },
     {
@@ -848,12 +1065,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20 · Derbi canario",
       "titulo": "UD Las Palmas vs CD Tenerife",
-      "participantes": ["UD Las Palmas", "CD Tenerife"],
+      "participantes": [
+        "UD Las Palmas",
+        "CD Tenerife"
+      ],
       "fechaHora": "2027-01-03T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -862,12 +1088,21 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "Real Oviedo vs CD Castellón",
-      "participantes": ["Real Oviedo", "CD Castellón"],
+      "participantes": [
+        "Real Oviedo",
+        "CD Castellón"
+      ],
       "fechaHora": "2027-01-03T18:30:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
       ]
     },
     {
@@ -876,12 +1111,23 @@
       "competicion": "liga-endesa",
       "jornada": "Jornada 16",
       "titulo": "Barça vs Kosner Baskonia",
-      "participantes": ["Barça", "FC Barcelona", "Kosner Baskonia", "Baskonia"],
+      "participantes": [
+        "Barça",
+        "FC Barcelona",
+        "Kosner Baskonia",
+        "Baskonia"
+      ],
       "fechaHora": "2027-01-03T19:00:00+01:00",
       "duracionMin": 125,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "movistar", "canal": "#Vamos" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "#Vamos"
+        }
       ]
     },
     {
@@ -890,12 +1136,21 @@
       "competicion": "serie-a",
       "jornada": "Jornada 17",
       "titulo": "Bolonia vs Juventus",
-      "participantes": ["Bolonia", "Juventus"],
+      "participantes": [
+        "Bolonia",
+        "Juventus"
+      ],
       "fechaHora": "2027-01-03T20:45:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 2" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
       ]
     },
     {
@@ -904,11 +1159,18 @@
       "competicion": "ligue-1",
       "jornada": "Jornada 15",
       "titulo": "Lens vs Paris Saint-Germain",
-      "participantes": ["Lens", "Paris Saint-Germain", "PSG"],
+      "participantes": [
+        "Lens",
+        "Paris Saint-Germain",
+        "PSG"
+      ],
       "fechaHora": "2027-01-03T20:45:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 3" }
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 3"
+        }
       ]
     },
     {
@@ -917,12 +1179,21 @@
       "competicion": "laliga-ea-sports",
       "jornada": "Jornada 18 · O Noso Derbi",
       "titulo": "RC Celta vs RC Deportivo de La Coruña",
-      "participantes": ["RC Celta", "RC Deportivo de La Coruña"],
+      "participantes": [
+        "RC Celta",
+        "RC Deportivo de La Coruña"
+      ],
       "fechaHora": "2027-01-03T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "DAZN LaLiga" },
-        { "plataforma": "megogo", "canal": "MEGOGO Futbol 1" }
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
       ]
     },
     {
@@ -931,12 +1202,355 @@
       "competicion": "laliga-hypermotion",
       "jornada": "Jornada 20",
       "titulo": "RCD Mallorca vs Real Sporting de Gijón",
-      "participantes": ["RCD Mallorca", "Real Sporting de Gijón"],
+      "participantes": [
+        "RCD Mallorca",
+        "Real Sporting de Gijón"
+      ],
       "fechaHora": "2027-01-03T21:00:00+01:00",
       "duracionMin": 120,
       "emisiones": [
-        { "plataforma": "dazn", "canal": "LaLiga TV Hypermotion" },
-        { "plataforma": "movistar", "canal": "LaLiga TV Hypermotion" }
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-03-nba-den-det",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Denver Nuggets vs Detroit Pistons",
+      "participantes": [
+        "Denver Nuggets",
+        "Detroit Pistons",
+        "Nikola Jokić"
+      ],
+      "fechaHora": "2027-01-03T23:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-ll2-leg-celb",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 20",
+      "titulo": "CD Leganés vs RC Celta Fortuna",
+      "participantes": [
+        "CD Leganés",
+        "RC Celta Fortuna"
+      ],
+      "fechaHora": "2027-01-04T19:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-acb-val-rma",
+      "deporte": "baloncesto",
+      "competicion": "liga-endesa",
+      "jornada": "Jornada 15",
+      "titulo": "Valencia Basket vs Real Madrid",
+      "participantes": [
+        "Valencia Basket",
+        "Real Madrid"
+      ],
+      "fechaHora": "2027-01-04T20:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "Movistar Plus+"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-ll-bet-ala",
+      "deporte": "futbol",
+      "competicion": "laliga-ea-sports",
+      "jornada": "Jornada 18",
+      "titulo": "Real Betis vs Deportivo Alavés",
+      "participantes": [
+        "Real Betis",
+        "Deportivo Alavés"
+      ],
+      "fechaHora": "2027-01-04T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN LaLiga"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-ll2-eld-ceu",
+      "deporte": "futbol",
+      "competicion": "laliga-hypermotion",
+      "jornada": "Jornada 20",
+      "titulo": "CD Eldense vs AD Ceuta FC",
+      "participantes": [
+        "CD Eldense",
+        "AD Ceuta FC"
+      ],
+      "fechaHora": "2027-01-04T21:00:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "LaLiga TV Hypermotion"
+        },
+        {
+          "plataforma": "movistar",
+          "canal": "LaLiga TV Hypermotion"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-nba-phi-atl",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Philadelphia 76ers vs Atlanta Hawks",
+      "participantes": [
+        "Philadelphia 76ers",
+        "Atlanta Hawks",
+        "Joel Embiid"
+      ],
+      "fechaHora": "2027-01-05T01:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-nba-ind-chi",
+      "deporte": "baloncesto",
+      "competicion": "nba",
+      "jornada": "Temporada Regular",
+      "titulo": "Indiana Pacers vs Chicago Bulls",
+      "participantes": [
+        "Indiana Pacers",
+        "Chicago Bulls"
+      ],
+      "fechaHora": "2027-01-05T01:00:00+01:00",
+      "duracionMin": 150,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-sa-gen-mon",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 18",
+      "titulo": "Génova vs AC Monza",
+      "participantes": [
+        "Génova",
+        "AC Monza"
+      ],
+      "fechaHora": "2027-01-05T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 2"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-sa-ven-rom",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 18",
+      "titulo": "Venezia vs AS Roma",
+      "participantes": [
+        "Venezia",
+        "AS Roma"
+      ],
+      "fechaHora": "2027-01-05T18:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-pl-ars-bre",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 20",
+      "titulo": "Arsenal vs Brentford",
+      "participantes": [
+        "Arsenal",
+        "Brentford"
+      ],
+      "fechaHora": "2027-01-05T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-pl-bha-bou",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 20",
+      "titulo": "Brighton & Hove Albion vs AFC Bournemouth",
+      "participantes": [
+        "Brighton & Hove Albion",
+        "AFC Bournemouth"
+      ],
+      "fechaHora": "2027-01-05T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-pl-eve-avl",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 20",
+      "titulo": "Everton vs Aston Villa",
+      "participantes": [
+        "Everton",
+        "Aston Villa"
+      ],
+      "fechaHora": "2027-01-05T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 2"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-pl-nfo-hul",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 20",
+      "titulo": "Nottingham Forest vs Hull City",
+      "participantes": [
+        "Nottingham Forest",
+        "Hull City"
+      ],
+      "fechaHora": "2027-01-05T20:30:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-sa-mil-fio",
+      "deporte": "futbol",
+      "competicion": "serie-a",
+      "jornada": "Jornada 18",
+      "titulo": "AC Milan vs Fiorentina",
+      "participantes": [
+        "AC Milan",
+        "Fiorentina"
+      ],
+      "fechaHora": "2027-01-05T20:45:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN"
+        },
+        {
+          "plataforma": "megogo",
+          "canal": "MEGOGO Futbol 1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-cdr-maj-atm",
+      "deporte": "futbol",
+      "competicion": "futbol-copa-del-rey",
+      "jornada": "Octavos de final",
+      "titulo": "CF Rayo Majadahonda vs Atlético de Madrid",
+      "participantes": [
+        "CF Rayo Majadahonda",
+        "Atlético de Madrid"
+      ],
+      "fechaHora": "2027-01-05T21:00:00+01:00",
+      "duracionMin": 125,
+      "emisiones": [
+        {
+          "plataforma": "movistar",
+          "canal": "Movistar Plus+"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-05-pl-sun-liv",
+      "deporte": "futbol",
+      "competicion": "premier-league",
+      "jornada": "Jornada 20",
+      "titulo": "Sunderland vs Liverpool",
+      "participantes": [
+        "Sunderland",
+        "Liverpool"
+      ],
+      "fechaHora": "2027-01-05T21:15:00+01:00",
+      "duracionMin": 120,
+      "emisiones": [
+        {
+          "plataforma": "dazn",
+          "canal": "DAZN 1"
+        }
       ]
     }
   ]
